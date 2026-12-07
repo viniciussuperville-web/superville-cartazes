@@ -19,6 +19,7 @@
 .m-oferta   { --frame: #E7110D; --box: #FEE502; }
 .m-clube    { --frame: #000000; --box: #FEE502; }
 .m-blackfriday { --frame: #1A1A1A; --box: #FEE502; }
+.m-natal { --frame: #B0000F; --box: #FEE502; }
 /* Black Friday: fundo de tijolos (imagem) atrás de tudo */
 .placa .bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
 .m-cashback { --frame: #000000; --box: #3BB87E; }
@@ -35,8 +36,8 @@
 /* tamanho FIXO das caixas, igual às artes do Canva (não muda com a dinâmica — a placa da gráfica é sempre igual) */
 .m-oferta .cx-branca   { flex-basis: 52.9em; }
 /* Black Friday: arte na proporção 210 x 267 mm — na folha A4 sobram 3 cm em cima para a dobra */
-.placa.m-blackfriday { height: calc(var(--w) * 1.27143); }
-.m-blackfriday .cx-branca { flex-basis: 42em; }
+.placa.m-blackfriday, .placa.m-natal { height: calc(var(--w) * 1.27143); }
+.m-blackfriday .cx-branca, .m-natal .cx-branca { flex-basis: 42em; }
 .m-clube .cx-branca    { flex-basis: 51em; }
 .m-cashback .cx-branca { flex-basis: 45.1em; }
 .placa .cx-cor    { background: var(--box); flex: 1 1 0; min-height: 0; padding: 2.4em 2.6em 2em; }

@@ -226,3 +226,7 @@ label.chk.destaque-chk { font-size: 14px; font-weight: 600; }
 /* Black Friday */
 .sw-blackfriday { background: linear-gradient(#1A1A1A 0 30%, #fff 30% 62%, #FEE502 62%); border: 3px solid #1A1A1A; }
 .tag.blackfriday { background: #1A1A1A; color: #FEE502; }
+
+/* Natal */
+.sw-natal { background: linear-gradient(#B0000F 0 30%, #fff 30% 62%, #FEE502 62%); border: 3px solid #B0000F; }
+.tag.natal { background: #B0000F; color: #fff; }
