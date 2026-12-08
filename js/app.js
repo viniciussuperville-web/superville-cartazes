@@ -684,11 +684,11 @@ async function imprimir(itens, modo = 'semfundo') {
           const slot = document.createElement('div');
           folha.appendChild(slot);
           // Black Friday / Natal saem sempre com o fundo; as outras, sem fundo (placa da gráfica).
-          // Com fundo, a placa mantém o tamanho padrão; no A6 as duas fileiras ficam juntas no meio da folha,
-          // longe da beirada de cima e de baixo (a impressora não imprime até a borda do papel).
+          // Com fundo, a placa fica 3 mm afastada das laterais e 4 mm do pé de cada espaço
+          // (a impressora não imprime até a borda do papel); a sobra em cima é a área de dobra.
           const cf = MODELOS[o.modelo]?.comFundo && modo !== 'branco';
           if (cf) slot.classList.add('cf');
-          montar(slot, o, { largura: T.largura + 'mm', tamanho: t, modo: cf ? 'fundo' : modo });
+          montar(slot, o, { largura: (cf ? T.largura - 6 : T.largura) + 'mm', tamanho: t, modo: cf ? 'fundo' : modo });
         }
       }
     }
