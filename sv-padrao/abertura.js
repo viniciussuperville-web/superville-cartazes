@@ -34,23 +34,23 @@
     "@font-face{font-family:'SV Montserrat';font-weight:700;font-display:swap;src:url('" + base + "montserrat-700.woff2') format('woff2')}" +
     "@font-face{font-family:'SV Montserrat';font-weight:800;font-display:swap;src:url('" + base + "montserrat-800.woff2') format('woff2')}" +
     /* abertura */
-    "#sv-abertura{position:fixed;inset:0;background:radial-gradient(700px 380px at 50% 38%,rgba(59,176,114,.22),transparent 70%),linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/32px 32px,linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px) 0 0/32px 32px,#0B0D0C;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;z-index:2147483000;transition:opacity .4s;font-family:'SV Montserrat',Montserrat,Arial,sans-serif}" +
+    "#sv-abertura{position:fixed;inset:0;background:radial-gradient(600px 340px at 50% 40%,rgba(59,176,114,.14),transparent 70%),#111111;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;z-index:2147483000;transition:opacity .4s;font-family:'SV Montserrat',Montserrat,Arial,sans-serif}" +
     "#sv-abertura.sai{opacity:0;pointer-events:none}" +
     "#sv-abertura img{width:min(150px,42vw);height:auto;mix-blend-mode:normal!important}" +
     "#sv-abertura .sv-nome{color:#fff;font-weight:700;letter-spacing:.3px;font-size:20px;line-height:1.2;text-align:center;padding:0 24px}" +
     "#sv-abertura .sv-spin{width:min(220px,60vw);height:3px;border-radius:3px;background:rgba(255,255,255,.10);overflow:hidden;position:relative}" +
-    "#sv-abertura .sv-spin:after{content:'';position:absolute;top:0;bottom:0;width:40%;border-radius:3px;background:linear-gradient(90deg,transparent,#7CE0A8,#3BB072);box-shadow:0 0 12px rgba(59,176,114,.8);animation:svcorre 1.1s ease-in-out infinite}" +
+    "#sv-abertura .sv-spin:after{content:'';position:absolute;top:0;bottom:0;width:40%;border-radius:3px;background:#3BB072;animation:svcorre 1.1s ease-in-out infinite}" +
     "@keyframes svcorre{from{left:-40%}to{left:100%}}" +
-    "#sv-abertura img{filter:drop-shadow(0 0 24px rgba(59,176,114,.35));animation:svsurge .6s ease both}" +
-    "#sv-abertura .sv-slogan{color:#7CE0A8;font-size:12px;letter-spacing:2.5px;text-transform:uppercase;font-weight:600;opacity:.85}" +
+    "#sv-abertura img{animation:svsurge .6s ease both}" +
+    "#sv-abertura .sv-slogan{color:#3BB072;font-size:13px;letter-spacing:.4px;font-weight:600}" +
     "@keyframes svsurge{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}" +
     "@media (prefers-reduced-motion:reduce){#sv-abertura *{animation:none!important}}" +
     "@keyframes svgira{to{transform:rotate(360deg)}}" +
     "@media print{#sv-abertura{display:none!important}}" +
     /* login */
-    ".sv-login-fundo{background:radial-gradient(700px 380px at 50% 38%,rgba(59,176,114,.18),transparent 70%),linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/32px 32px,linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px) 0 0/32px 32px,#0B0D0C!important;background-attachment:fixed!important}" +
-    ".sv-login{max-width:400px!important;width:100%!important;margin:32px auto!important;padding:0!important;background:#fff!important;border:1px solid rgba(59,176,114,.35)!important;border-radius:20px!important;overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.04),0 24px 60px rgba(0,0,0,.45),0 0 60px rgba(59,176,114,.15)!important;text-align:left!important;color:#1F2328!important;font-family:'SV Montserrat',Montserrat,Arial,sans-serif!important;min-height:0!important}" +
-    ".sv-login-head{background:radial-gradient(320px 120px at 50% 0,rgba(59,176,114,.25),transparent 70%),linear-gradient(180deg,#151A17,#0B0D0C)!important;position:relative;color:#fff!important;padding:26px!important;display:flex!important;flex-direction:column!important;align-items:center!important;gap:8px!important;text-align:center!important;border-bottom:2px solid #3BB072!important;box-shadow:0 2px 16px rgba(59,176,114,.45)!important;margin:0!important}" +
+    ".sv-login-fundo{background:radial-gradient(900px 420px at 85% -10%,rgba(59,176,114,.16),transparent 60%),radial-gradient(700px 360px at -10% 110%,rgba(242,183,5,.10),transparent 60%),#F5F6F3!important;background-attachment:fixed!important}" +
+    ".sv-login{max-width:400px!important;width:100%!important;margin:32px auto!important;padding:0!important;background:#fff!important;border:1px solid rgba(16,24,20,.08)!important;border-radius:20px!important;overflow:hidden;box-shadow:0 2px 6px rgba(16,24,20,.06),0 20px 48px rgba(16,24,20,.12)!important;text-align:left!important;color:#1F2328!important;font-family:'SV Montserrat',Montserrat,Arial,sans-serif!important;min-height:0!important}" +
+    ".sv-login-head{background:#111111!important;position:relative;color:#fff!important;padding:26px!important;display:flex!important;flex-direction:column!important;align-items:center!important;gap:8px!important;text-align:center!important;border-bottom:4px solid #3BB072!important;margin:0!important}" +
     ".sv-login-head img{width:130px!important;max-width:60%!important;height:auto!important;margin:0 0 4px!important;mix-blend-mode:normal!important;border-radius:0!important}" +
     ".sv-login-head b{font-size:20px;font-weight:700;line-height:1.2;color:#fff}" +
     ".sv-login-head small{font-size:13px;opacity:.75;color:#fff;font-weight:400}" +
@@ -59,7 +59,7 @@
     ".sv-login-body input:not([type=checkbox]):not([type=radio]),.sv-login-body select{display:block;width:100%!important;box-sizing:border-box;border:1px solid #D1D5DB!important;border-radius:12px!important;padding:12px 13px!important;background:#fff!important;color:#1F2328!important;font-family:inherit!important;font-size:16px!important;font-weight:500!important;letter-spacing:normal!important;margin:0 0 12px!important;outline:none;height:auto!important}" +
     ".sv-login-body input:focus,.sv-login-body select:focus{border-color:#3BB072!important;box-shadow:0 0 0 3px rgba(59,176,114,.18)!important}" +
     ".sv-login-body label input,.sv-login-body label select{margin-top:5px!important}" +
-    ".sv-login-body .sv-btn,.sv-login-body button[type=submit]{display:block;width:100%!important;background:linear-gradient(180deg,#45C07F,#2FA266)!important;box-shadow:0 1px 0 rgba(255,255,255,.25) inset,0 8px 20px rgba(59,176,114,.35)!important;color:#fff!important;border:0!important;border-radius:12px!important;padding:13px 18px!important;font-family:inherit!important;font-size:15px!important;font-weight:700!important;cursor:pointer;margin-top:8px!important;box-shadow:none!important;text-transform:none!important;letter-spacing:normal!important}" +
+    ".sv-login-body .sv-btn,.sv-login-body button[type=submit]{display:block;width:100%!important;background:linear-gradient(180deg,#45C07F,#2FA266)!important;box-shadow:0 1px 0 rgba(255,255,255,.25) inset,0 6px 14px rgba(59,176,114,.25)!important;color:#fff!important;border:0!important;border-radius:12px!important;padding:13px 18px!important;font-family:inherit!important;font-size:15px!important;font-weight:700!important;cursor:pointer;margin-top:8px!important;box-shadow:none!important;text-transform:none!important;letter-spacing:normal!important}" +
     ".sv-login-body .sv-btn:hover,.sv-login-body button[type=submit]:hover{background:#2D8F5A!important}" +
     ".sv-login-body .sv-aviso{color:#6B7280;font-size:13px;margin:0 0 14px;line-height:1.45}";
 
