@@ -664,6 +664,7 @@ $$('[data-imp]').forEach(b => b.addEventListener('click', async () => {
 
 // monta as folhas: primeiro todas as A4, depois A5 (2 por folha, deitada) e A6 (4 por folha).
 // Cada tamanho usa uma "página nomeada" no CSS, então A4 em pé e A5 deitada saem na mesma impressão.
+const MARGEM_CF = 6; // mm de margem de segurança nas placas impressas com fundo
 async function imprimir(itens, modo = 'semfundo') {
   const porTam = { A4: [], A5: [], A6: [] };
   itens.forEach(o => TAMS.forEach(t => { for (let k = 0; k < (o.copias?.[t] || 0); k++) porTam[t].push(o); }));
@@ -683,8 +684,11 @@ async function imprimir(itens, modo = 'semfundo') {
         for (const o of lista.slice(i, i + T.porFolha)) {
           const slot = document.createElement('div');
           folha.appendChild(slot);
-          // Black Friday sai sempre com o fundo; as outras, sem fundo (placa da gráfica)
-          montar(slot, o, { largura: T.largura + 'mm', tamanho: t, modo: MODELOS[o.modelo]?.comFundo && modo !== 'branco' ? 'fundo' : modo });
+          // Black Friday / Natal saem sempre com o fundo; as outras, sem fundo (placa da gráfica).
+          // Com fundo, a placa fica 6 mm afastada das bordas: a impressora não imprime até a beirada do papel.
+          const cf = MODELOS[o.modelo]?.comFundo && modo !== 'branco';
+          if (cf) slot.classList.add('cf');
+          montar(slot, o, { largura: (cf ? T.largura - 2 * MARGEM_CF : T.largura) + 'mm', tamanho: t, modo: cf ? 'fundo' : modo });
         }
       }
     }
