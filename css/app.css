@@ -127,7 +127,9 @@ label.chk input { width: auto; }
 .folha.c1 { grid-template-columns: 210mm; grid-template-rows: 297mm; }
 /* cada placa fica no pé do seu espaço: a Black Friday (mais baixa) deixa a área de dobra livre em cima */
 .folha > div { display: flex; flex-direction: column; justify-content: flex-end; overflow: hidden; }
-.folha > div.cf { background: #8E0010 center top / cover no-repeat; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.folha > div.cf .dobra { flex: 1; display: flex; align-items: center; justify-content: center; border-bottom: .3mm dashed #999; min-height: 0; }
+.folha > div.cf .dobra span { font: 700 3.2mm/1 Montserrat, Arial, sans-serif; letter-spacing: .6mm; color: #888; }
+.folha.c1 > div.cf .dobra span { font-size: 4.5mm; }
 .folha.c2a5 { grid-template-columns: 148.5mm 148.5mm; grid-template-rows: 210mm; }
 .folha.c2a6 { grid-template-columns: 105mm 105mm; grid-template-rows: 148.5mm 148.5mm; }
 

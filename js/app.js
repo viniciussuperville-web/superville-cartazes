@@ -684,11 +684,11 @@ async function imprimir(itens, modo = 'semfundo') {
           const slot = document.createElement('div');
           folha.appendChild(slot);
           // Black Friday / Natal saem sempre com o fundo; as outras, sem fundo (placa da gráfica).
-          // Com fundo, a arte preenche a folha toda: a área de dobra em cima de cada placa
-          // também recebe o fundo do modelo, e a placa fica no tamanho padrão.
+          // Com fundo, a placa fica no tamanho padrão e a sobra em cima é a área de dobra (em branco, com "DOBRE AQUI").
           const cf = MODELOS[o.modelo]?.comFundo && modo !== 'branco';
-          if (cf) { slot.classList.add('cf'); slot.style.backgroundImage = `url(${MODELOS[o.modelo].fundo})`; }
+          if (cf) slot.classList.add('cf');
           montar(slot, o, { largura: T.largura + 'mm', tamanho: t, modo: cf ? 'fundo' : modo });
+          if (cf) slot.insertAdjacentHTML('afterbegin', '<div class="dobra"><span>DOBRE AQUI</span></div>');
         }
       }
     }
