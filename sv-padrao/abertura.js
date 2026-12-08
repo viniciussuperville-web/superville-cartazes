@@ -69,7 +69,7 @@
   // abertura
   var el = document.createElement("div");
   el.id = "sv-abertura"; el.setAttribute("role", "status"); el.setAttribute("aria-label", "Carregando " + nome);
-  el.innerHTML = '<img alt="SuperVille Supermercado" src="' + LOGO + '"><div class="sv-nome"></div><div class="sv-spin"></div><div class="sv-slogan">Coisas boas acontecem aqui</div>';
+  el.innerHTML = '<img alt="SuperVille Supermercado" src="' + LOGO + '"><div class="sv-nome"></div><div class="sv-spin"></div><div class="sv-slogan">Coisas Boas Acontecem Aqui!</div>';
   el.querySelector(".sv-nome").textContent = nome;
   (document.body || document.documentElement).appendChild(el);
 
