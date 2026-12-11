@@ -165,8 +165,8 @@
 .placa.modo-semfundo.t-A5:not(.l-avista) .desc { max-height: 14em; }
 .placa.modo-semfundo.l-avista .desc { margin-top: calc(10em + var(--desce, 0mm)); }
 /* A6 da gráfica (OFERTA vermelha): descrição menor e mais baixa, para ficar dentro da caixa branca */
-.placa.modo-semfundo.t-A6.l-avista { --desce: 5mm; }
-.placa.modo-semfundo.t-A6.l-avista .desc { max-height: 19em; min-height: 11em; }
+.placa.modo-semfundo.t-A6.l-avista { --desce: 12mm; }
+.placa.modo-semfundo.t-A6.l-avista .desc { max-height: 17em; min-height: 9em; }
 .placa.modo-semfundo .cx-cor { padding-top: calc(2.4em + var(--desce-cor, 0mm)); }
 .placa.modo-semfundo.l-depor .cx-cor { padding-top: calc(1em + var(--desce-cor, 0mm)); }
 /* impressão: vermelho do preço mais forte (a impressora puxa o vermelho claro para o laranja) */
