@@ -233,3 +233,6 @@ label.chk.destaque-chk { font-size: 14px; font-weight: 600; }
 /* Natal */
 .sw-natal { background: linear-gradient(#B0000F 0 30%, #fff 30% 62%, #FEE502 62%); border: 3px solid #B0000F; }
 .tag.natal { background: #B0000F; color: #fff; }
+/* Ano Novo */
+.sw-anonovo { background: linear-gradient(#111 0 30%, #fff 30% 62%, #FEE502 62%); border: 3px solid #000; box-shadow: inset 0 0 0 1px #C9A24A; }
+.tag.anonovo { background: #000; color: #E8C468; }

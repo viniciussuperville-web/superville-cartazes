@@ -11,6 +11,7 @@ export const MODELOS = {
   blackfriday: { nome: 'Black Friday',   hdr: 'assets/hdr-blackfriday.jpg', fundo: 'assets/bf-fundo.jpg', comFundo: true },
   // Natal: também impressa COM o fundo, na mesma medida da Black Friday (210 x 267 mm + dobra)
   natal: { nome: 'Natal',                 hdr: 'assets/hdr-natal.jpg', fundo: 'assets/natal-fundo.jpg', comFundo: true },
+  anonovo: { nome: 'Ano Novo',            hdr: 'assets/hdr-anonovo.jpg', fundo: 'assets/anonovo-fundo.jpg', comFundo: true },
 };
 
 export const MECANICAS = {

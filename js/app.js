@@ -683,7 +683,7 @@ async function imprimir(itens, modo = 'semfundo') {
         for (const o of lista.slice(i, i + T.porFolha)) {
           const slot = document.createElement('div');
           folha.appendChild(slot);
-          // Black Friday / Natal saem sempre com o fundo; as outras, sem fundo (placa da gráfica).
+          // Black Friday / Natal / Ano Novo saem sempre com o fundo; as outras, sem fundo (placa da gráfica).
           // Com fundo, a placa fica no tamanho padrão e a sobra em cima é a área de dobra (em branco, com "DOBRE AQUI").
           const cf = MODELOS[o.modelo]?.comFundo && modo !== 'branco';
           if (cf) slot.classList.add('cf');
